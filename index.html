@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Шпион</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="menu">
+  <input id="name" placeholder="Имя">
+  <input id="room" placeholder="Код комнаты">
+  <button onclick="create()">Создать</button>
+  <button onclick="join()">Войти</button>
+</div>
+
+<div id="game" class="hidden">
+  <div id="table"></div>
+  <div id="info"></div>
+  <div id="controls"></div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #0b3d2e;
+  color: white;
+  font-family: Arial;
+}
+
+.hidden { display: none; }
+
+#table {
+  width: 90vmin;
+  height: 90vmin;
+  border-radius: 50%;
+  background: radial-gradient(circle, #1c7c54, #083a2b);
+  margin: auto;
+}
